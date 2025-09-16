@@ -104,7 +104,7 @@ export default function ChatInterface({ sessionId }: ChatInterfaceProps) {
             </div>
             <div>
               <h3 className="font-semibold text-foreground">Legal Assistant</h3>
-              <p className="text-sm text-muted-foreground">Powered by Gemini AI</p>
+              
             </div>
           </div>
           <div className="flex space-x-2">

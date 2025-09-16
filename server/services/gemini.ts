@@ -90,7 +90,7 @@ Respond about Indian laws in a clear, helpful manner.
 If not English, reply in the same language when possible, but always include the disclaimer.`;
 
   try {
-    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
     const response = await model.generateContent(prompt);
 
     return response.response.text() || "I couldn't process your voice input. Please try again.";

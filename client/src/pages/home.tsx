@@ -67,7 +67,7 @@ export default function Home() {
   return (
     <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
       {/* Hero Section */}
-      <div className="gradient-bg rounded-2xl p-8 text-white mb-8">
+      <div className="gradient-bg rounded-2xl p-8 text-black mb-8">
         <div className="max-w-3xl">
           <h2 className="text-3xl font-bold mb-4">AI-Powered Legal Assistant for Indian Laws</h2>
           <p className="text-lg opacity-90 mb-6">
@@ -76,7 +76,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap gap-3">
             {legalTopics.map((topic) => (
-              <Badge key={topic} variant="secondary" className="bg-white/20 text-white border-white/30">
+              <Badge key={topic} variant="secondary" className="bg-white/20 text-black border-white/30">
                 {topic}
               </Badge>
             ))}
